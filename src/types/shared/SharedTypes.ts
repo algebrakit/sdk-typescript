@@ -58,7 +58,7 @@ export interface TagDescription {
   stepType: 'STRATEGY' | 'ALGEBRA' | 'CALCULATE' | 'ROUND' | 'CONCEPT';
   errors?: Array<{
     id: string;
-    type: Array<'misconception' | 'mistake'>;
+    type: Array<'MISCONCEPTION' | 'MISTAKE'>;
     descr: Record<string, string>;
   }>;
 }

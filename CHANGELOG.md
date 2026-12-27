@@ -2,6 +2,11 @@
 
 All notable changes to `@algebrakit/sdk` are listed here. The project follows [semantic versioning](https://semver.org).
 
+## 1.2.1
+
+### Fixed
+- The error types in `TagDescription` are `MISCONCEPTION` and `MISTAKE`, in capitals, as the API returns them. Code that compares with the lowercase values now gets a compile error; that comparison never matched.
+
 ## 1.2.0
 
 The request and response types now match the API. Only types changed, not runtime behavior. Because some types are wider, strict code can get new compile errors: where it relies on `weight` being present, assigns `inputStatus` to an `ExerciseStatus`, or handles every value of one of these types.

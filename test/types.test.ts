@@ -12,7 +12,13 @@ const infoResponse: SessionInfoResponse = {
   success: true,
   skillTaxonomyVersion: 'akit.skill-taxonomy.v2.0',
   skillMapping: 'acme.algebra.v3',
-  tagDescriptions: {},
+  tagDescriptions: {
+    ExpandSingleBrackets: {
+      descr: { en: 'Expanding a single pair of parentheses' },
+      stepType: 'ALGEBRA',
+      errors: [{ id: 'SkippingTerms', type: ['MISCONCEPTION', 'MISTAKE'], descr: { en: 'Not multiplying all terms' } }],
+    },
+  },
   elements: [
     {
       id: 'e1',
