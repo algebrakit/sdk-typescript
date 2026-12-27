@@ -21,6 +21,10 @@ export interface SessionInfoResponse {
   creationTimestamp?: number;
   elements: Array<ElementInfo>;
   tagDescriptions: Record<string, TagDescription>;
+  /** Version of the Algebrakit skill taxonomy that the skill tags belong to, e.g. `akit.skill-taxonomy.v2.0`. */
+  skillTaxonomyVersion?: string;
+  /** Full id of the skill mapping that was applied to the skill tags, if any. */
+  skillMapping?: string;
   scoring?: InteractionScoring;
 }
 

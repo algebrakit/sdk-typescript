@@ -2,6 +2,23 @@
 
 All notable changes to `@algebrakit/sdk` are listed here. The project follows [semantic versioning](https://semver.org).
 
+## 1.2.0
+
+The request and response types now match the API. Only types changed, not runtime behavior. Because some types are wider, strict code can get new compile errors: where it relies on `weight` being present, assigns `inputStatus` to an `ExerciseStatus`, or handles every value of one of these types.
+
+### Added
+- Request options for `getSessionScore` and `getSessionInfo`: `withEvents`, `withEventAnnotations`, `withTags` and `withTagDescriptions`.
+- Request options for `getSessionInfo`: `withDerivations`, `withScoring`, `skillMapping` and `skillTaxonomyVersion`.
+- `NEXT_STEP` as a tag `source` and as an annotation type.
+- `itemType: 'IMAGE'` and the image's `data` in `ElementItemInfo`.
+- The `InputStatus` type.
+- `HINT` annotations, `text`, `answer`, `gapIndex`, `row` and `col` in `Annotation`, and `skillsTodo` in `InteractionEvent` (`getSessionScore`).
+- `skillTaxonomyVersion` and `skillMapping` in `SessionInfoResponse`, and `answer` in `InfoAnnotation` (`getSessionInfo`).
+
+### Fixed
+- `inputStatus` is an `InputStatus`, the engine's result for the input (such as `PARSE_ERROR`), instead of an `ExerciseStatus`.
+- `weight` in `FeedbackTag` is optional.
+
 ## 1.1.0
 
 ### Added

@@ -48,6 +48,14 @@ export interface SessionScoreRequest {
   sessionId: string;
   /** Lock the session, so that the student can't change it anymore. */
   lockSession?: boolean;
+  /** Include the events (evaluations, hints, etc.) of each interaction. Default: true. If false, `events` is missing in the response. */
+  withEvents?: boolean;
+  /** Include the annotations of each event, such as the student's input and the feedback. Default: true. */
+  withEventAnnotations?: boolean;
+  /** Include skill tags. Default: true. If false, `tags` is missing in the response. */
+  withTags?: boolean;
+  /** Include descriptions of the skill tags. Defaults to the value of `withTags`. */
+  withTagDescriptions?: boolean;
 }
 
 export interface SessionLockRequest {
@@ -57,6 +65,28 @@ export interface SessionLockRequest {
 
 export interface SessionInfoRequest {
   sessionId: string;
+  /** Include the worked solution of each interaction, step by step. Default: true. */
+  withDerivations?: boolean;
+  /** Include the events (evaluations, hints, etc.) of each interaction. Default: true. If false, `events` is missing in the response. */
+  withEvents?: boolean;
+  /** Include the annotations of each event, such as the student's input and the feedback. Default: true. */
+  withEventAnnotations?: boolean;
+  /** Include skill tags. Default: true. If false, `tags` is missing in the response. */
+  withTags?: boolean;
+  /** Include descriptions of the skill tags. Defaults to the value of `withTags`. */
+  withTagDescriptions?: boolean;
+  /** Include the scoring. Default: true. If false, `scoring` is missing in the response. */
+  withScoring?: boolean;
+  /**
+   * Translate the skill tags with a skill mapping defined for your account: its name, optionally with a version,
+   * for example `skill-map` or `skill-map.v3`. Can't be combined with `skillTaxonomyVersion`.
+   */
+  skillMapping?: string;
+  /**
+   * Return the skill tags in this major version of the Algebrakit skill taxonomy, for example
+   * `akit.skill-taxonomy.v1`. Can't be combined with `skillMapping`.
+   */
+  skillTaxonomyVersion?: string;
 }
 
 export interface SessionRetrieveRequest {
