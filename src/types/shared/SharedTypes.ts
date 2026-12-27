@@ -11,7 +11,8 @@ export type InteractionType =
   | 'CHOICE'
   | 'OPEN_ANSWER'
   | 'MODEL_METHOD'
-  | 'MODEL_METHOD_FREEFORM';
+  | 'MODEL_METHOD_FREEFORM'
+  | 'ARITHMETIC_STRATEGIES';
 
 export type ExerciseStatus =
   | 'FINISHED'

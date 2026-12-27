@@ -2,6 +2,11 @@
 
 All notable changes to `@algebrakit/sdk` are listed here. The project follows [semantic versioning](https://semver.org).
 
+## 1.2.2
+
+### Fixed
+- `InteractionType` was missing `ARITHMETIC_STRATEGIES`.
+
 ## 1.2.1
 
 ### Fixed

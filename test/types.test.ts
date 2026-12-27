@@ -26,6 +26,7 @@ const infoResponse: SessionInfoResponse = {
       items: [
         { itemType: 'TEXT', content: '<p>Solve</p>' },
         { itemType: 'IMAGE', data: 'data:image/png;base64,' },
+        { id: 'i2', itemType: 'INTERACTION', interactionType: 'ARITHMETIC_STRATEGIES' },
         {
           id: 'i1',
           itemType: 'INTERACTION',
